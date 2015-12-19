@@ -1,7 +1,6 @@
-Welcome to the WineNotes wiki!
-App feature overview:
+## App feature overview:
 
-Wine Notes Tab
+**Wine Notes Tab**
 * Enter rating info for a given wine on various dimensions
 * Slider cells have specific info text that accompanies selected values
 * Sliders can be slid or snapped to a clicked point, and adjust their values to be rounded to specific points for each rating dimension
@@ -13,12 +12,12 @@ Wine Notes Tab
 * Submitted reviews are saved in CoreData
 * Tableview data is kept until submit, at which point it is reset to a blank slate
 
-Review History Tab
+**Review History Tab**
 * See all reviews fetched from core data, and search by title, wine varietal and aroma tag. 
 * Share past reviews to Facebook
 * Delete reviews from the database
 
-Aroma Wheel
+**Aroma Wheel**
 * Scent and Mouth aroma cells segue to a popover view of the aroma wheel
 * Aroma wheel is rotated with a pan gesture (tap to stop)
 * Wheel is drawn programmatically using UIBezierPaths, and a tap gesture recognizer calculates which aroma is tapped in order to add it to the embedded tag view
@@ -26,11 +25,11 @@ Aroma Wheel
 * Tags are arranged in a collection view layout, from which they can be removed by tapping the ‘x’ button
 * Collection view is blurred using UIVisualEffectView
 
-Share Reviews
+**Share Reviews**
 * Allows you to connect to other users using the same app, as long as you are on the same wifi network (also works between simulator/phone for testing purposes)
 * Recent reviews (in the last 6 hours) are broadcasted to connected peers both on connection and then as they are submitted (managed by a PeerConnectionManager class)
 * Peers’ reviews are visible in a collection view once the connection has been accepted
 
-Map View Tab
+**Map View Tab**
 * Allows you to see where you have rated wines in the past
 * Populates callout with wine title, varietal and image	
